@@ -1,0 +1,290 @@
+.App {
+  text-align: center;
+}
+
+/* ///////////////////////////////////////////// */
+/* 구글 폰트 임포트 */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+/* /////////////헤더부분///////////// */
+.MainHeader {
+  display: flex;
+  justify-content: center; /* 가로 중앙 정렬 */
+  align-items: center; /* 세로 중앙 정렬 */
+  position: fixed; /* 헤더를 상단에 고정 */
+  top: 0; /* 화면 상단에 고정 */
+  left: 0;
+  height: 50px;
+  width: 100%; /* 화면 너비를 100% 차지 */
+  background-color: #ff9999; /* 헤더 배경색 */
+  padding: 10px 0; /* 상하 여백을 줄여서 높이 축소 */
+  font-size: 28px; /* 글자 크기 줄이기 */
+  font-weight: bold; /* 글자 두껍게 */
+  font-family: 'Playfair Display', serif; /* 폰트 스타일 */
+  color: white; /* 글자 색상 */
+  z-index: 2; /* 헤더가 다른 요소들 위에 위치하도록 설정 */
+}
+
+/* 헤더 내 버튼 */
+.HeaderButtons {
+  position: absolute;
+  right: 20px; /* 오른쪽에 위치 */
+  display: flex;
+  gap: 10px; /* 버튼 간격 */
+}
+
+.Button {
+  background-color: white; /* 버튼 배경 */
+  color: #ff9999; /* 버튼 글자색 */
+  border: 1px solid #ff6666; /* 버튼 테두리 */
+  border-radius: 20px; /* 버튼 둥글게 */
+  padding: 8px 15px; /* 버튼 내부 여백 */
+  font-size: 16px; /* 글자 크기 */
+  font-weight: bold; /* 글자 두껍게 */
+  cursor: pointer; /* 마우스 포인터 표시 */
+  transition: all 0.3s ease; /* 마우스 오버 시 애니메이션 */
+}
+
+.Button:hover {
+  background-color: #ff6666; /* 마우스 오버 시 배경색 */
+  color: white; /* 마우스 오버 시 글자색 */
+}
+
+/* /////////////바디부분///////////// */
+.BackgroundContainer {
+  width: 100%;
+  height: calc(100vh - 120px); /* 헤더의 높이를 제외한 나머지 공간 차지 */
+  background-size: cover; /* 배경 이미지가 화면을 꽉 채우도록 */
+  background-position: center; /* 배경 이미지를 화면 중앙에 맞추기 */
+  background-repeat: no-repeat; /* 배경 이미지 반복하지 않도록 */
+  padding-top: 100px; /* 헤더 아래로 컨텐츠가 시작되도록 여백 추가 */
+}
+
+.SearchContainer {
+  width: 50%; /* 화면의 절반 크기 */
+  margin: 10px auto; /* 위쪽 여백, 가로 중앙 정렬 */
+  display: flex;
+  justify-content: center; /* 가로 중앙 정렬 */
+  align-items: center; /* 세로 중앙 정렬 */
+}
+
+/* 검색창 박스 스타일 */
+.SearchBox {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px; /* 부드러운 모서리 */
+  padding: 10px 20px;
+  width: 100%; /* 부모 요소에 맞게 채우기 */
+  max-width: 500px; /* 최대 크기 500px (구글 검색창 크기와 비슷) */
+  height: 30px; /* 구글 검색창과 비슷한 높이 */
+  margin-bottom: 20px;
+}
+
+/* 돋보기 아이콘 */
+.SearchBox i {
+  margin-right: 10px; /* 아이콘과 입력창 사이 간격 */
+  font-size: 18px; /* 아이콘 크기 */
+}
+
+/* 검색 입력창 */
+.SearchBox input {
+  border: none;
+  outline: none;
+  font-size: 16px; /* 글자 크기 */
+  color: #333; /* 글자 색상 */
+  width: 100%; /* 입력창이 부모 요소에 맞게 늘어남 */
+  padding: 10px;
+  border-radius: 20px; /* 부드러운 모서리 */
+  height: 100%; /* 높이를 부모 요소에 맞게 채움 */
+}
+
+/* ///////////////////// */
+/* 큰 div 컨테이너 */
+/* 3개의 문단 */
+.SectionContainer {
+  display: flex;
+  justify-content: space-between; /* 3개의 문단을 가로로 배치 */
+  margin-top: 60px;
+  margin-bottom: 60px;
+  width: 90%; /* 가로 크기 80% */
+  margin: 0 auto; /* 중앙 정렬 */
+  background-color: rgba(0, 0, 0, 0.1); /* 배경색 연하게 */
+  padding: 20px;
+  border-radius: 15px; /* 둥근 모서리 */
+}
+
+.SectionContent {
+  background-color: white; /* 문단 배경색 */
+  border-radius: 10px; /* 둥근 모서리 */
+  width: 32%; /* 3개 문단이 가로로 나열되므로 32% 크기 */
+  padding: 20px;
+  text-align: left;
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* 문단 그림자 */
+  font-size: 18px; /* 글자 크기 */
+  color: #333; /* 글자 색상 */
+  height: 450px;
+  margin-right: 20px;
+}
+
+/* 마지막 문단 오른쪽 여백 제거 */
+.SectionContent:last-child {
+  margin-right: 0;
+}
+
+/* ///////////////////// */
+
+/* 3개의 문단을 감싸는 큰 div (배경색 추가) */
+.ContentWrapper {
+  background-color: rgba(200, 200, 200, 0.1); /* 배경을 조금 연하게 설정 */
+  padding: 20px;
+  margin-bottom: 100px; /* 푸터와 간격을 띄우기 위해 아래쪽에 여백 추가 */
+  border-radius: 15px; /* 둥근 모서리 */
+}
+
+/* 푸터 스타일 */
+.Footer {
+  display: flex;
+  justify-content: center; /* 푸터 텍스트 중앙 정렬 */
+  align-items: center; /* 푸터 텍스트 세로 중앙 정렬 */
+  padding: 15px 20px; /* 푸터 내 텍스트와 버튼을 위한 여백 */
+  background-color: #282c34; /* 푸터 배경색 */
+  color: white; /* 푸터 글자 색상 */
+  width: 100%; /* 푸터 가로 크기 */
+  position: fixed; /* 푸터를 화면 하단에 고정 */
+  bottom: 0; /* 화면 하단에 위치 */
+  left: 0;
+  height: 10px; /* 높이는 자동으로 조정 */
+  z-index: 2; /* 다른 요소들 위에 위치 */
+  text-align: center; /* 푸터 텍스트 중앙 정렬 */
+}
+.FooterText {
+  font-size: 16px; /* 푸터 글자 크기 */
+}
+
+
+/* 채팅 버튼 */
+.ChatButton {
+  width: 50px; /* 버튼 크기 */
+  height: 50px;
+  background-color: #61dafb; /* 버튼 배경색 */
+  border-radius: 50%; /* 원형 버튼 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* 버튼 그림자 */
+  border: none;
+  position: fixed; /* 화면에서 고정 */
+  right: 20px; /* 화면 오른쪽 끝에서 20px 떨어지게 설정 */
+  bottom: 20px; /* 화면 하단에서 20px 떨어지게 설정 */
+  z-index: 3; /* 푸터보다 위에 배치 */
+}
+
+/* 모달 관련 스타일 */
+.ReactModal__Content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  width: 400px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 닫기 버튼 */
+.ReactModal__Close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* 회원가입 제목 스타일 */
+h3 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* 입력칸 스타일 */
+input[type="text"], input[type="password"], input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+/* 중복확인 버튼 스타일 */
+button[type="button"] {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button[type="button"]:hover {
+  background-color: #45a049;
+}
+
+/* 회원가입 버튼 스타일 */
+button[type="submit"] {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* 폼 레이아웃 스타일 */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+/* ///////////////////////////////////////////// */
+
+/* 페이지 전체 크기 설정 */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 페이지 스크롤 비활성화 */
+  height: 100%; /* 전체 페이지 높이 설정 */
+}

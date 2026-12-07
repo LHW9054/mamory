@@ -8,6 +8,7 @@
 
 | | |
 |---|---|
+| **練習した技術** | React の state とモーダル、Express の API、MySQL 連携 |
 | **期間** | 2024.11 〜 2025.01 |
 | **人数** | 1名 |
 | **技術** | React 18, Node.js, Express, MySQL |
@@ -49,6 +50,7 @@ npm start
 
 | | |
 |---|---|
+| **연습한 기술** | React state와 모달, Express API, MySQL 연동 |
 | **기간** | 2024.11 ~ 2025.01 |
 | **인원** | 1명 |
 | **기술** | React 18, Node.js, Express, MySQL |

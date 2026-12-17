@@ -1,4 +1,11 @@
+<img src="docs/banner.png" width="100%" alt="MaMoRy">
+
 # MaMoRy
+
+<img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 
 [日本語](#日本語) | [한국어](#한국어)
 
@@ -14,25 +21,25 @@
 | **技術** | React 18, Node.js, Express, MySQL |
 | **状態** | メイン画面のレイアウトと会員登録まで。レビュー・検索・チャットは未実装 |
 
-### 担当したこと
+### 🙋 担当したこと
 
 - メイン画面のレイアウト
 - 会員登録モーダル（ID重複確認、パスワード確認）
 - 会員登録 API と DB 設計
 
-### ポイント
+### 💡 ポイント
 
 - 画面（React）と API（Express）を分けて作りました
 - パスワードはソルト付きハッシュで保存します
 
-### 画面
+### 🖼️ 画面
 
 | メイン | 会員登録 |
 |---|---|
 | ![メイン](docs/main.png) | ![会員登録](docs/signup.png) |
 
 
-### 動かし方
+### 🚀 動かし方
 
 ```bash
 npm install
@@ -56,25 +63,25 @@ npm start
 | **기술** | React 18, Node.js, Express, MySQL |
 | **상태** | 메인 화면 레이아웃과 회원가입까지. 리뷰·검색·채팅은 미구현 |
 
-### 담당한 부분
+### 🙋 담당한 부분
 
 - 메인 화면 레이아웃
 - 회원가입 모달 (아이디 중복 확인, 비밀번호 확인)
 - 회원가입 API와 DB 설계
 
-### 포인트
+### 💡 포인트
 
 - 화면(React)과 API(Express)를 나눠 만들었습니다
 - 비밀번호는 솔트를 붙인 해시로 저장합니다
 
-### 화면
+### 🖼️ 화면
 
 | 메인 | 회원가입 |
 |---|---|
 | ![메인](docs/main.png) | ![회원가입](docs/signup.png) |
 
 
-### 실행 방법
+### 🚀 실행 방법
 
 ```bash
 npm install
